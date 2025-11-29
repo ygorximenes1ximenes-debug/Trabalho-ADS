@@ -1,0 +1,370 @@
+:root{
+    --color-primary-1: #fff9ea;
+    --color-primary-2: #ffe8b4;
+    --color-primary-3: #f8d477;
+    --color-primary-4: #ffe100;
+    --color-primary-5: #ffcb45;
+    --color-primary-6: #e9a209;
+
+    --color-neutra-1: #1d1d1d;
+    --color-neutra-2: #fff;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F7F3E8;
+}
+
+.usuario-logado{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #155724;
+    font-weight: 500;
+}
+
+.usuario-logado i{
+    font-size: 1.1rem;
+    color: #155724;
+}
+
+.btn-logout{
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-logout:hover{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.area-admin{
+    padding: 120px 20px 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container-admin{
+    background-color: var(--color-neutra-2);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 20px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.container-admin h2{
+    color: #155724;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #155724;
+    padding-bottom: 10px;
+}
+
+.form-produto{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full-width{
+    grid-column: span 3;
+}
+
+.form-group label{
+    font-weight: 500;
+    color: var(--color-neutra-1);
+}
+
+.form-group input,
+.form-group textarea{
+    padding: 12px 15px;
+    border: 2px solid ;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    outline: none;
+    border-color: var#155724;
+}
+
+.form-group textarea{
+    resize: vertical;
+}
+
+.btn-cadastrar{
+    background-color: #155724;
+    color: var(--color-neutra-2);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+    align-self: flex-start;
+}
+
+.btn-cadastrar:hover{
+    background-color: #155724;
+}
+
+.msg-sucesso{
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.msg-erro{
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.tabela-produtos{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.tabela-produtos th,
+.tabela-produtos td{
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-primary-2);
+}
+
+.tabela-produtos th{
+    background-color: var(--color-primary-5);
+    color: var(--color-neutra-2);
+    font-weight: 600;
+}
+
+.tabela-produtos tr:hover{
+    background-color: var(--color-primary-1);
+}
+
+.tabela-produtos .descricao-cell{
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tabela-produtos .acoes{
+    display: flex;
+    gap: 10px;
+}
+
+.btn-excluir{
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-excluir:hover{
+    background-color: #c82333;
+}
+
+.sem-produtos{
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 30px;
+}
+
+input[type="file"]{
+    padding: 10px;
+    border: 2px dashed #155724;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #a3e9b3;
+}
+
+input[type="file"]:hover{
+    border-color: #155724;
+}
+
+#preview-imagem img{
+    max-width: 150px;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.img-produto-tabela{
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+@media screen and (max-width: 768px) {
+    .form-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full-width{
+        grid-column: span 1;
+    }
+
+    .area-admin{
+        padding: 100px 15px 30px 15px;
+    }
+
+    .container-admin{
+        padding: 20px;
+    }
+
+    .tabela-produtos{
+        font-size: 0.9rem;
+    }
+
+    .tabela-produtos th,
+    .tabela-produtos td{
+        padding: 8px 10px;
+    }
+
+    .tabela-produtos .descricao-cell{
+        max-width: 150px;
+    }
+
+    .usuario-logado{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .tabela-produtos{
+        display: block;
+        overflow-x: auto;
+    }
+}
+
+.config-whatsapp{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-whatsapp{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-whatsapp .prefixo{
+    background-color: #3E8C54;;
+    border: 2px solid #3E8C54;;
+    padding: 12px 15px;
+    border-radius: 8px 0 0 8px;
+    font-weight: 600;
+    color: #3E8C54;;
+}
+
+.input-whatsapp input{
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid var(--color-primary-2);
+    border-left: none;
+    border-radius: 0;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    max-width: 200px;
+}
+
+.input-whatsapp input:focus{
+    outline: none;
+    border-color: var(--color-primary-5);
+}
+
+.btn-salvar-whatsapp{
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 0 8px 8px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-salvar-whatsapp:hover{
+    background-color: #128C7E;
+}
+
+.config-whatsapp .hint{
+    color: #666;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+.config-whatsapp h2 i{
+    color: #25D366;
+    margin-right: 8px;
+}
+
+@media screen and (max-width: 768px) {
+    .input-whatsapp{
+        flex-wrap: wrap;
+    }
+
+    .input-whatsapp .prefixo{
+        border-radius: 8px 0 0 8px;
+    }
+
+    .input-whatsapp input{
+        border-radius: 0 8px 8px 0;
+        border-left: none;
+        max-width: none;
+    }
+
+    .btn-salvar-whatsapp{
+        width: 100%;
+        border-radius: 8px;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}

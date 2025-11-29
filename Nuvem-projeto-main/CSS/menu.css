@@ -1,0 +1,125 @@
+header{
+    display: flex;
+    height: 90px;
+    background-color: #F7F3E8;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+#navbar{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding:0px 20px;
+}
+i{
+    color: rgb(247, 216, 159);    
+    justify-content: flex-start;
+}
+#nav_list{
+    display: flex;
+    width: 70%;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 50px;
+}
+#nav_list li{
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+#nav_list li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #0A3D7A;
+    transition: 0.3s ease;
+}
+#nav_list li a:hover,
+#nav_list li a.active{
+    color: #3E8C54;
+}
+#nav_list li a.active::after,
+#nav_list li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: #3E8C54;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+
+.nav-item{
+    /* background-color: red; */
+    padding: 10px;
+}
+.nav-link{
+    font-size: 20px;
+    color: #0A3D7A;
+    text-decoration: none;
+}
+.nav-link:hover{
+    color: black;
+}
+
+.mobile-menu, .mobile-btn{
+    display: none;
+}
+
+@media screen and (max-width: 1170px) {
+    #nav_list, #navbar{
+        display: none;
+    }
+    .mobile-btn{
+        display: block;
+        border: none;
+        background-color: transparent;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+    .mobile-btn i {
+        color:#0A3D7A ;
+    }
+    .mobile-menu.active{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .mobile-nav-list{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 55px 30px;
+        background-color: #0A3D7A;
+        border-radius: 10px;
+        margin-top: 150px;
+        
+        
+
+    }
+    .mobile-nav-list, .nav-item{
+        list-style: none;
+        text-align: center;
+    }
+    .nav-item a{
+        color: aliceblue;
+    }
+    .nav-item:hover{
+        background-color: aliceblue;
+        opacity: 0.3;
+    }
+    .nav-item a:hover{
+        color:red;
+
+    }
+}

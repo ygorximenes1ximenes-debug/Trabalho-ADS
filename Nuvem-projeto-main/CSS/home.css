@@ -1,0 +1,137 @@
+@import url('cardapio.css');
+@import url('depoimentos.css');
+@import url('footer.css');
+:root{
+    --color-primary-1: #fff9ea;
+    --color-primary-2: #ffe8b4;
+    --color-primary-3: #f8d477;
+    --color-primary-4: #ffe100;
+    --color-primary-5: #ffcb45;
+    --color-primary-6: #e9a209;
+
+    --color-neutra-1:#1d1d1d;
+    --color-neutra-2:#fff;
+}
+*{
+    text-decoration: none;
+    list-style: none;
+}
+html, body{
+
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+.home{
+    background-color: #F7F3E8;
+}
+.btn-default{
+    background-color: #0A3D7A;
+    border: none;
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.2);
+    transition: background-color .3s ease;
+    color: var(--color-neutra-2);
+}
+.btn-default:hover{
+    background-color:  #3E8C54;
+}
+.home{
+    display: flex;
+    min-height: calc(100vh - 91px);
+    position: relative;
+}
+.cta{
+    width: 35%;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+
+.cta .title{
+    font-size: 4rem;
+    color: #0A3D7A;
+}
+.cta .title span{
+    color: #0A3D7A;
+}
+
+.cta .descricao{
+    font-size: 1.2rem;
+    color: #01290c;
+}
+.cta h2{
+    color: #3E8C54;
+}
+.cta-buttons{
+    display: flex;
+    gap: 24px;
+}
+.cta-buttons a{
+    color: #F2C438;
+}
+.phone-button{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background-color: var(--color-neutra-2);
+    padding: 8px 14px;
+    font-weight: 500;
+    border-radius: 12px;
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.2);
+}
+.banner{
+    display: flex;
+    margin: auto;
+}
+.banner img{
+    display: flex;
+    margin: auto;
+}
+.section-title{
+    color: #01290c;
+    font-size: 2rem;
+    text-align: center;
+}
+.section-subtitle{
+    text-align: center;
+    font-size: 2.1875rem;
+    color: #0A3D7A;
+}
+
+@media screen and (max-width: 980px) {
+    .banner{
+        display: none;
+    }
+    .cta{
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+    .home{
+        min-height: 100%;
+    }
+    .title{
+        font-size: 1.5rem;
+    }
+    .descricao{
+        font-size: 2rem;
+    }
+}

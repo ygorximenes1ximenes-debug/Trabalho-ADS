@@ -1,0 +1,15 @@
+footer{
+    background-color: #0A3D7A;;
+}
+.footer-itens{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 8% 24px 8%;
+    align-items: center;
+    background-color: #0A3D7A;
+}
+.copyright{
+    color: #F2C438;
+    font-weight: 500;
+    font-size: 18px;
+}
